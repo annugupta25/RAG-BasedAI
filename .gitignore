@@ -1,0 +1,10 @@
+Videos/
+audios/
+jsons/
+newjsons/
+unused/
+
+*.mp3
+*.webm
+*.json
+*.joblib

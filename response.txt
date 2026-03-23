@@ -1,0 +1,9 @@
+So you're wondering why we use HTML in web development. Well, let's go back to the previous video where we talked about HTML, CSS, and JavaScript. We also discussed how setting width and height in HTML can affect the layout of our page, and how we can use CSS to control the layout.
+
+In video 2, we also talked about the importance of seeing the code while we're working on it. We set up our HTML, CSS, and JavaScript files so that we can see the code clearly, and we also discussed how we can use the Live Preview extension to see the live preview of our website.
+
+In this video, we'll dive deeper into the importance of HTML and why it's a fundamental skill for web development.
+
+If you're new to HTML, you might be wondering why we need it. HTML (Hypertext Markup Language) is the standard markup language used to create web pages. It's what gives the structure and content to our web pages. Without HTML, we wouldn't be able to create websites with text, images, links, and other interactive elements.
+
+In the next video, we'll be discussing SEO and Core Web Vitals in HTML, which is related to the question you asked. If you'd like to learn more about why we use HTML, you can skip to video 6, where we'll be covering that topic.
